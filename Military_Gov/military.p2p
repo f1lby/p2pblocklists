@@ -221,6 +221,7 @@
 203.0.68.0-203.0.71.255 Australian Army/defence.GOV.AU 25SEPTEMBER2025:203.0.68.0-203.0.71.255
 203.5.216.0-203.5.217.255 Australian Department of Defence.MIL.AU 17December2026:203.5.216.0-203.5.217.255
 203.5.220.0-203.5.243.255 Australian Department of Defence.MIL.AU 17December2026:203.5.220.0-203.5.243.255
+203.6.0.0-203.6.127.255 Australian Department of Defence.MIL.AU 21December2026:203.6.0.0-203.6.127.255
 204.34.0.0-204.37.255.255 DoD Network Information Center.MIL.US 24June2025:204.34.0.0-204.37.255.255
 205.0.0.0-205.55.255.255 DoD Network Information Center.MIL.US 26March2025:205.0.0.0-205.55.255.255
 205.56.0.0-205.117.255.255 Navy Network Information Center.MIL.US 26March2025:205.56.0.0-205.117.255.255
