@@ -1421,6 +1421,8 @@
 139.19.0.0-139.19.255.255 Max-Planck-Institut fuer Informatik.DE 23December2026:139.19.0.0-139.19.255.255
 139.20.0.0-139.20.255.255 dfn/Technische Universitaet Bergakademie Freiberg.DE 23December2026:139.20.0.0-139.20.255.255
 139.21.0.0-139.25.255.255 siemens.DE 23December2026:139.21.0.0-139.25.255.255
+139.27.0.0-139.27.255.255 thyssenkrupp Steel Europe.DE 23December2026:139.27.0.0-139.27.255.255
+139.28.0.0-139.28.3.255 SachsenGigaBit GmbH.DE 23December2026:139.28.0.0-139.28.3.255
 139.30.0.0/16 rostock university.DE:139.30.0.0-139.30.255.255
 139.66.0.0-139.66.255.255 sap.DE 18June2024:139.66.0.0-139.66.255.255
 139.75.0.0-139.75.255.255 Alfred-Wegener-Institut.DE 18June2024:139.75.0.0-139.75.255.255
